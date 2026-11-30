@@ -12,9 +12,9 @@
 # from a context staged with `clearcutt-factory render --context-dir`, where
 # $ANNOTATIONS (comma-separated) records the base for `clearcutt-factory rebase`:
 #   annotation-manifest[linux/amd64].org.opencontainers.image.base.name=ghcr.io/northcutted/clearcutt-showcase/platform/run-python:3.14
-#   annotation-manifest[linux/amd64].org.opencontainers.image.base.digest=sha256:7d7ebfe3c7677d75516808aba295f8282131e0138cb8c7c34c90840a06355e1b
+#   annotation-manifest[linux/amd64].org.opencontainers.image.base.digest=sha256:7324bd5e2e2129ae18111880d4023b527d825d150b86e049f8310a81571f1273
 #   annotation-manifest[linux/arm64].org.opencontainers.image.base.name=ghcr.io/northcutted/clearcutt-showcase/platform/run-python:3.14
-#   annotation-manifest[linux/arm64].org.opencontainers.image.base.digest=sha256:eeb3569c246ffcc33f328b8bd4e97942b92e88e40060f57f2610f1cc7a8b6285
+#   annotation-manifest[linux/arm64].org.opencontainers.image.base.digest=sha256:65cb06eda42b80c39d1ac2b19e30943dbdf75aa66539698d30619c7c4318f9b7
 
 ARG TARGETARCH
 
@@ -40,7 +40,7 @@ python3 -m pip install --no-deps --no-build-isolation --no-compile --target /out
 FACTORY_EOF
 
 # ---- app ----
-FROM ghcr.io/northcutted/clearcutt-showcase/platform/run-python:3.14@sha256:9e70c196831f89db3d666f1c7fe7158c8e3071c63bfd10b969fabc332ac01cdc
+FROM ghcr.io/northcutted/clearcutt-showcase/platform/run-python:3.14@sha256:bf57d94a53b0990fee32bf76803fcb36dfcbf7d5ced4d6e6bddc775d5b19f09a
 COPY --link --from=build /out/ /app/
 ENV PORT="8080"
 ENV PYTHONDONTWRITEBYTECODE="1"
