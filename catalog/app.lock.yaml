@@ -2,9 +2,9 @@
 apiVersion: factory.clearcutt.dev/v1alpha1
 kind: Lock
 generator: clearcutt-factory v0.4.1
-contentDigest: sha256:8e366a7ac6941885e3bd13a0320f797629e34b58c5e611f2627377560c68905b
+contentDigest: sha256:0e3aa8bfe7d7fff41b4588fbc2128bf845e3b098ee9c1a77cef50b13f1b13ae4
 inputsDigest: sha256:5fad5afeede76b1a8de9ccfa707dbfbcd29873ab9824e228b36d4fa74e4cb3a1
-sourceDateEpoch: 1797724800
+sourceDateEpoch: 1798329600
 profile:
   ref: ghcr.io/northcutted/clearcutt-showcase/factory/org:1
   digest: sha256:1bb0b6d38484a7d9046da615b855dfda3a5692cb31ff2a1fb00408b943a77fe2
@@ -17,7 +17,7 @@ builder:
     digest: sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
   toolbox:
     ref: cgr.dev/chainguard/wolfi-base:latest
-    digest: sha256:08fde33c72c0d405d41a7176291e445d12572ce9adc8fe494aa0be6e92f826a5
+    digest: sha256:0832f44406b8c9adac5783a829e2cae1daa7a7f32f56e61135f13151995385fc
 base:
   ref: ghcr.io/northcutted/clearcutt-showcase/platform/run-python:3.14
   digest: sha256:b0e198af326198a040b725e9691aa080bc9c51e4e6269a1b215bc520c01f69aa
